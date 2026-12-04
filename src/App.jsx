@@ -1,15 +1,26 @@
 import React from "react";
-import Header from "./components/header/Header";
-import Skills from "./components/skills/Skills";
-import Projects from "./components/projects/Projects";
-import Contact from "./components/contact/Contact";
-import Footer from "./components/footer/Footer";
-import "./App.css";
+// import Header from "./components/header/Header";
+// import Skills from "./components/skills/Skills";
+// import Projects from "./components/projects/Projects";
+// import Contact from "./components/contact/Contact";
+// import Footer from "./components/footer/Footer";
+// import "./App.css";
 
 function App() {
   return (
-    <div className="app">
-      <section id="home">
+    <div
+      style={{
+        position: "fixed",
+        top: 0,
+        left: 0,
+        width: "100%",
+        height: "100%",
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+      }}
+    >
+      {/* <section id="home">
         <Header />
       </section>
 
@@ -25,7 +36,9 @@ function App() {
         <Contact />
       </section>
 
-      <Footer />
+      <Footer /> */}
+
+      <h1 style={{ margin: 0, textAlign: "center" }}>Currently Not Live</h1>
     </div>
   );
 }
